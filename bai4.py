@@ -1,3 +1,22 @@
+'''
+- Input
+    lựa chọn menu
+    id sản phẩm 
+    số lg
+- output
+    dữ liệu đã chuẩn hóa
+    thông báo thành công hc lỗi
+- các hàm cần dùng: remove, get, strip, upper, isdigit, 
+- Pseudocode 
+- in menu
+- nhận lựa chọn 
+- 1: hiện ra bảng
+- 2: nhập id, ktra id có tồn tại k, có cho mua, không thì báo lỗi
+- 3: nhập id, ktra id có tồn tại k, có cho nhập, không thì báo lỗi
+- 4: duyệt list xem có cái nào chưa đc mua k, nếu k thì duyệt chạy để lấy doanh thu cùng với max
+- 5: thoát
+'''
+
 product_list = [
     {
         "product_id": "SP001",
@@ -131,21 +150,3 @@ Mời bạn nhập lựa chọn: '''
         case _:
             print("Lỗi cú pháp, vui lòng nhập lại!!!")
             
-'''
-- Input
-    lựa chọn menu
-    id sản phẩm 
-    số lg
-- output
-    dữ liệu đã chuẩn hóa
-    thông báo thành công hc lỗi
-- các hàm cần dùng: remove, get, strip, upper, isdigit, 
-- Pseudocode 
-- in menu
-- nhận lựa chọn 
-- 1: hiện ra bảng
-- 2: nhập id, ktra id có tồn tại k, có cho mua, không thì báo lỗi
-- 3: nhập id, ktra id có tồn tại k, có cho nhập, không thì báo lỗi
-- 4: duyệt list xem có cái nào chưa đc mua k, nếu k thì duyệt chạy để lấy doanh thu cùng với max
-- 5: thoát
-'''
